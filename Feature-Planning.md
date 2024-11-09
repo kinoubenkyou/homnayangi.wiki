@@ -1,5 +1,5 @@
 User:
 
-- sign in -> read
+- sign in -> sign in done
 - create -> read
 - read
