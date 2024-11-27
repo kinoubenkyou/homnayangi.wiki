@@ -1,8 +1,8 @@
 User:
 
-- sign in
-  - sign-in view
-  - signed-in view
+- ~~sign in~~
+  - ~~sign-in view~~
+  - ~~signed-in view~~
 
 - read
   - read view
