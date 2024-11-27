@@ -6,7 +6,7 @@ User:
 
 - read
   - read view
-  - require sign-in
+    - require sign-in
   - user-sign-in view redirect to read view
   - remove signed-in view
 
@@ -18,4 +18,4 @@ Homepage:
 
 - read
   - read view
-  - require sign-in
+    - require sign-in
