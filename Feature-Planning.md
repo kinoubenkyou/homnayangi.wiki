@@ -19,3 +19,6 @@ Place:
 - read
   - place model
   - read view
+
+- create
+  - create view
