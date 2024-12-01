@@ -14,11 +14,14 @@ User:
   - ~~create view~~
   - ~~redirect to read view~~
 
-Place:
+Places:
+
+- ~~read~~
+  - ~~place model~~
+  - ~~read view~~
+
+Reviews:
 
 - read
-  - place model
+  - review model
   - read view
-
-- create
-  - create view
